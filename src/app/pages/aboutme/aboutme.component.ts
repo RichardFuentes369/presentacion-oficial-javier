@@ -31,9 +31,9 @@ export class AboutmeComponent {
 
   calcularEdad(){
     moment.locale("es");
-    const a = moment([moment().format('YYYY'), moment().format('MM'), moment().format('DD')]);
-    const b = moment([1996, 6, 1]);
-    const anhos = a.diff(b, 'year')
+    const a = moment();
+    const b = moment('1996-06-01', 'YYYY-MM-DD'); 
+    const anhos = a.diff(b, 'years');
     return anhos
   }
 
